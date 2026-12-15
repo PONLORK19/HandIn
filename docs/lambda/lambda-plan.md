@@ -95,6 +95,6 @@ We did not build a prototype today. The code of the first function is in `lambda
 - [x] Every name follows the naming rules above.
 - [x] The event inventory has at least four rows from at least two user stories.
 - [x] Section 3 is complete, including the loop check.
-- [ ] Every picture shows in the Workspace tab of the course website.
-- [ ] The pull request is merged into `main`.
+- [x] Every picture shows in the Workspace tab of the course website.
+- [x] The pull request is merged into `main`.
 - [ ] The Lab 6 resources are deleted, and any prototype function and bucket are either deleted or named by the rules above.
