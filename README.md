@@ -6,3 +6,9 @@ Students upload homework for an assignment; the teacher sees who submitted, when
 
 - `docs/lambda/lambda-plan.md`: the Lambda plan report
 - `lambda/<function-name>/lambda_function.py`: Lambda function code
+
+## Architecture
+
+![Architecture diagram](docs/architecture/architecture.svg)
+
+- `docs/proposal/proposal.md`: proposal and architecture design (Task 1)
