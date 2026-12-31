@@ -1,5 +1,7 @@
 # HandIn: Team 10, cloud computing capstone
 
+Shared rules for all team members.
+
 HandIn is a website where students hand in homework and the teacher sees who submitted, when, and who was late. It is the team capstone of a cloud computing (AWS) course, built by five students. The whole app must be hosted on AWS.
 
 Repository: https://github.com/PONLORK19/HandIn
