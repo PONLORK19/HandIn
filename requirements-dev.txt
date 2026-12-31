@@ -1,0 +1,3 @@
+-r webapp/requirements.txt
+pytest
+moto[s3,dynamodb,sts]
